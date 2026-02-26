@@ -72,3 +72,9 @@ The pipeline generates:
 - Convert pipeline into modular production-ready package  
 
 ---
+
+
+## References
+
+- Yu et al., 2022 — Dynamic Programming for GNIO  
+  https://arxiv.org/abs/2011.03305
